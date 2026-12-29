@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Правовая информация и политика конфиденциальности сайта «РЫБНЫЙ ГИД».">
+    <title>Правовая информация | РЫБНЫЙ ГИД</title>
+    <meta name="theme-color" content="#0a192f">
+    <meta name="author" content="??????? ?????? ?????? ???">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/icons/icon-192.png">
+    <link rel="stylesheet" href="css/style.css?v=39">
+    <style>
+        .legal-page { max-width: 900px; margin: 0 auto; padding: 96px 20px 50px; }
+        .legal-page h1 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 800; margin-bottom: 8px; }
+        .legal-page .glass-card { padding: 20px; margin: 16px 0; }
+        .legal-page h2 { color: var(--accent); font-size: 22px; margin-bottom: 10px; }
+        .legal-page h3 { font-size: 16px; margin: 14px 0 6px; color: var(--text); }
+        .legal-page p, .legal-page li { color: var(--text-muted); line-height: 1.65; margin-bottom: 8px; }
+        .legal-page ul { padding-left: 22px; }
+        .legal-page a { color: var(--accent); }
+        .legal-page .updated { font-size: 13px; opacity: 0.8; }
+        .legal-page .footer-link-btn { color: var(--accent); font-weight: 600; }
+    </style>
+</head>
+<body>
+    <nav aria-label="Главное меню"><a class="logo" href="index.html">🐟 РЫБНЫЙ ГИД</a><a class="btn btn-outline" href="index.html">На главную</a></nav>
+    <main class="legal-page">
+        <h1>Правовая информация</h1>
+        <p class="lead">Автор, условия использования справочника и политика конфиденциальности сайта «РЫБНЫЙ ГИД».</p>
+
+        <section class="glass-card">
+            <h2>Автор и связь</h2>
+            <p>Автор учебного проекта: Максим Бузмаков, Новосибирская область. Проект учебный и некоммерческий.</p>
+            <p>По вопросам о сайте и материалах используйте чат-бот проекта в MAX.</p>
+            <p>При обращении не отправляйте паспортные данные и другие сведения, не нужные для ответа.</p>
+        </section>
+
+        <section id="privacy" class="glass-card">
+            <h2>Политика конфиденциальности</h2>
+            <p class="updated">Обновлено: 27 декабря 2026 года.</p>
+
+            <h3>1. Общие сведения</h3>
+            <p>Сайт «РЫБНЫЙ ГИД» — учебный справочник по рыбам Новосибирской области. Регистрация на сайте отсутствует, сайт не запрашивает имя, телефон, адрес или адрес электронной почты посетителя.</p>
+
+            <h3>2. Данные, которые хранятся в браузере</h3>
+            <p>Записи журнала уловов, избранные виды рыб, настройки темы и фильтров, личные метки и заметки на карте хранятся в localStorage вашего браузера и не отправляются на сервер приложения. Вы сами решаете, какие сведения туда вносить; не указывайте в заметках чужие контакты и другие персональные данные.</p>
+
+            <h3>3. Сетевые данные и внешние сервисы</h3>
+            <p>При открытии страниц выбранный хостинг может фиксировать IP-адрес, дату и время запроса, сведения о браузере и запрошенные страницы в журналах доступа. Хостинг и домен ещё не выбраны. До публичного запуска эта политика будет дополнена сведениями о хостинге, месте обработки данных и сроках хранения журналов.</p>
+            <p>Онлайн-карта подключает библиотеку MapLibre (unpkg) и картографические данные (Carto) только после нажатия кнопки «Включить онлайн-карту». До нажатия внешние картографические запросы не выполняются. После включения эти сервисы получают технические данные сетевых запросов, включая IP-адрес.</p>
+
+            <h3>4. Обращения по электронной почте</h3>
+            <p>Если вы пишете на указанный адрес, автор получает адрес отправителя и содержание письма и использует их только для ответа. Письма также обрабатываются почтовым сервисом.</p>
+
+            <h3>5. Удаление данных</h3>
+            <p>Локальные записи можно удалить кнопкой ниже или в настройках браузера (очистка данных сайта). Удаление локальных записей не удаляет скачанные копии и журналы хостинга. По вопросам удаления переписки можно написать автору.</p>
+            <button type="button" class="btn btn-outline" id="clearLocalData">Удалить локальные записи</button>
+            <p id="clearStatus" aria-live="polite"></p>
+        </section>
+
+        <section id="rules-source" class="glass-card">
+            <h2>Правила рыболовства и ограничения</h2>
+            <p>Справочник предназначен для ознакомления. Сроки, разрешённые снасти и нормы зависят от конкретного участка и действующей редакции правил. Калькулятор и план поездки не выдают разрешение на лов.</p>
+            <p><a href="https://fish.gov.ru/wp-content/uploads/2024/11/pravila_rybolovstva_dlya_zapadno_sibirskogo_rybohozyajstvennogo_bassejna.pdf" target="_blank" rel="noopener noreferrer">Приказ Минсельхоза России № 646 от 30.10.2020 (официальный PDF, Росрыболовство)</a> · <a href="https://www.consultant.ru/document/cons_doc_LAW_379425/" target="_blank" rel="noopener noreferrer">справочная версия</a></p>
+            <p><a href="https://vtu.fish.gov.ru/" target="_blank" rel="noopener noreferrer">Верхнеобское управление Росрыболовства</a> · <a href="https://mpr.nso.ru/page/2615" target="_blank" rel="noopener noreferrer">Красная книга НСО</a></p>
+            <p>Основные нормы и сроки (раздел V, пункт 36.9, таблицы 42 и 42.1) сверены с опубликованным текстом 27.12.2026. Документ действует до 1 сентября 2027 года и в 2026 году изменялся. Перед поездкой проверьте актуальную редакцию и региональные ограничения.</p>
+        </section>
+
+        <section class="glass-card">
+            <h2>Тексты, изображения и авторские права</h2>
+            <p>Тексты и оформление справочника подготовлены автором проекта. Сведения о правилах рыболовства и охраняемых видах приводятся со ссылками на источники.</p>
+            <p>Основные фотографии сопровождаются ссылками на страницы Wikimedia Commons. Для проверки авторства и условий использования откройте страницу конкретного файла. Силуэты используются вместо непроверенных внешних снимков.</p>
+            <p><a href="https://creativecommons.org/licenses/" target="_blank" rel="noopener noreferrer">Условия лицензий Creative Commons</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-links"><a href="index.html">На главную</a> · <a href="about.html">О проекте и методике</a> · <a href="legal.html#privacy">Политика конфиденциальности</a> · <button type="button" class="footer-link-btn" data-contact-open>Связаться</button></p>
+        <p class="footer-copy">? 2026. ??????? ?????? ??????? ????.</p>
+    </footer>
+    <script src="js/privacy.js?v=1"></script>
+    <script src="js/contact.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="О проекте «РЫБНЫЙ ГИД»: цель, задачи, методика сбора данных, источники, устройство сайта и автор.">
+    <title>О проекте — РЫБНЫЙ ГИД</title>
+    <meta name="theme-color" content="#0a192f">
+    <meta name="author" content="??????? ?????? ?????? ???">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css?v=39">
+    <style>
+        .about-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 96px 20px 60px;
+        }
+        .about-page h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        .about-page .lead {
+            color: var(--text-muted);
+            max-width: 720px;
+            margin-bottom: 28px;
+        }
+        .about-page .glass-card {
+            margin-bottom: 18px;
+        }
+        .about-page h2 {
+            color: var(--accent);
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+        .about-page h3 {
+            font-size: 16px;
+            margin: 14px 0 6px;
+            color: var(--text);
+        }
+        .about-page p,
+        .about-page li {
+            color: var(--text);
+            font-size: 15px;
+            line-height: 1.65;
+        }
+        .about-page p { margin-bottom: 10px; }
+        .about-page ul,
+        .about-page ol { padding-left: 22px; margin-bottom: 10px; }
+        .about-page li { margin-bottom: 6px; }
+        .about-page a { color: var(--accent); }
+        .about-page .back {
+            display: inline-block;
+            margin-bottom: 24px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .about-page .back:hover { text-decoration: underline; }
+        .about-page table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0 4px;
+            font-size: 14px;
+        }
+        .about-page th,
+        .about-page td {
+            border-bottom: 1px solid var(--border);
+            padding: 8px 6px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .about-page th { color: var(--text-muted); font-weight: 600; }
+        .about-page .note {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div id="canvas-container" aria-hidden="true"><canvas id="bgCanvas"></canvas></div>
+
+    <nav aria-label="Главное меню">
+        <a href="index.html" class="logo">🐟 РЫБНЫЙ ГИД</a>
+        <a href="index.html" class="btn btn-outline" style="padding:8px 16px;font-size:13px;">На главную</a>
+    </nav>
+
+    <main class="about-page">
+        <a class="back" href="index.html">← Вернуться на главную</a>
+        <h1>О проекте</h1>
+        <p class="lead">«РЫБНЫЙ ГИД» — школьный сайт-справочник по рыбам Новосибирской области: как они выглядят, где и когда их ловить, что можно и что нельзя, как безопасно вести себя на льду и на воде.</p>
+
+        <div class="glass-card">
+            <h2>Цель и задачи</h2>
+            <p><strong>Цель:</strong> собрать в одном доступном месте справочные сведения о рыбалке в Новосибирской области и помочь начинающему рыбаку соблюдать правила и беречь природу.</p>
+            <p><strong>Задачи:</strong></p>
+            <ul>
+                <li>показать виды рыб региона, включая редкие, охраняемые и чужеродные;</li>
+                <li>объяснить сезоны клёва, подходящие снасти и наживки;</li>
+                <li>напомнить сроки нерестовых запретов, минимальные размеры и суточные нормы;</li>
+                <li>дать калькулятор улова, журнал наблюдений, викторины и печатные памятки;</li>
+                <li>предупредить об опасности тонкого льда и правилах поведения на воде.</li>
+            </ul>
+        </div>
+
+        <div class="glass-card">
+            <h2>Методика и источники</h2>
+            <p>Сведения собирались из открытых официальных и справочных источников и кратко пересказывались своими словами. Там, где данных недостаточно, на карточке стоит пометка об ориентировочности или указан источник.</p>
+            <table>
+                <thead>
+                    <tr><th>Что взято</th><th>Откуда</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Нормы вылова, минимальные размеры, сроки нерестовых запретов и зимовальных ям</td>
+                        <td><a href="https://fish.gov.ru/wp-content/uploads/2024/11/pravila_rybolovstva_dlya_zapadno_sibirskogo_rybohozyajstvennogo_bassejna.pdf" target="_blank" rel="noopener noreferrer">Приказ Минсельхоза России от 30.10.2020 № 646 (официальный PDF)</a> и <a href="https://www.consultant.ru/document/cons_doc_LAW_379425/" target="_blank" rel="noopener noreferrer">справочная версия</a>. Основные нормы сверены 27.12.2026; актуальную редакцию проверяйте перед выездом.</td>
+                    </tr>
+                    <tr>
+                        <td>Редкие и охраняемые виды</td>
+                        <td>Красная книга Новосибирской области (животные)</td>
+                    </tr>
+                    <tr>
+                        <td>Дополнительные виды, фотографии и наблюдения</td>
+                        <td>Открытые данные iNaturalist; фотографии основных видов — Wikimedia Commons (автор и лицензия указаны на карточке)</td>
+                    </tr>
+                    <tr>
+                        <td>Описания, сезоны клёва, наживки, советы</td>
+                        <td>Обобщение литературы по ихтиофауне Обского бассейна и рыбацкой практики; сведения ориентировочные</td>
+                    </tr>
+                    <tr>
+                        <td>Памятка по безопасности</td>
+                        <td>Общие правила МЧС и ГИМС о поведении на льду и на воде; перед выходом сверяйтесь с местными предупреждениями</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="note">Сроки клёва, места и размеры отдельных рыб ориентировочные и зависят от водоёма, погоды и года. Перед рыбалкой проверяйте действующую редакцию правил и местные запреты.</p>
+        </div>
+
+        <div class="glass-card">
+            <h2>Как устроен сайт</h2>
+            <h3>Справочник и фильтры</h3>
+            <p>Карточки рыб можно отбирать по категории, статусу, водоёму и сезону, искать по названию или латыни. Понравившиеся виды сохраняются в избранное.</p>
+            <h3>Наживки и прикормки</h3>
+            <p>Каталог животных и растительных наживок, прикормок и искусственных приманок с советами по применению.</p>
+            <h3>Правила, калькулятор и памятки</h3>
+            <p>Калькулятор проверяет минимальный размер и суточную норму, печатный чек-лист и памятка по безопасности выводятся на один лист A4.</p>
+            <h3>Викторины и журнал</h3>
+            <p>«Угадай рыбу» работает по фото или силуэтам в двух уровнях сложности. Журнал уловов считает статистику по видам, месяцам и местам, а резервную копию можно сохранить в JSON и перенести на другое устройство.</p>
+            <h3>Карта и офлайн-режим</h3>
+            <p>На карте отмечены ориентировочные районы водоёмов и места, добавленные пользователем. Метки можно добавлять в избранное и снабжать заметками. Сайт устанавливается на телефон как приложение и открывается без интернета (справочник, калькулятор, чек-лист и памятка).</p>
+        </div>
+
+        <div class="glass-card">
+            <h2>Технологии</h2>
+            <p>Чистые HTML, CSS и JavaScript без сборщиков и фреймворков. Карта — MapLibre GL JS и OpenStreetMap/Carto. Данные хранятся на устройстве пользователя в localStorage. Для работы без сети используется service worker и манифест веб-приложения. Хостинг статический, подходит любой веб-сервер или GitHub Pages.</p>
+            <p class="note">Все пользовательские записи (уловы, метки, избранное, настройки) остаются в браузере и никуда не отправляются.</p>
+        </div>
+
+        <div class="glass-card">
+            <h2>Автор</h2>
+            <p>Проект выполнил Бузмаков Максим, Новосибирская область. Проект учебный и некоммерческий.</p>
+            <p>Сайт носит образовательный характер. Если заметили неточность в правилах или описании, проверьте официальный текст приказа № 646: приоритет всегда у действующих нормативных документов. Правовые условия и политика конфиденциальности — на странице <a href="legal.html">«Правовая информация»</a>.</p>
+        </div>
+
+        <p><a class="back" href="index.html">← Вернуться на главную</a></p>
+    </main>
+
+    <footer>
+        <p>РЫБНЫЙ ГИД — ЗНАЙ БОЛЬШЕ. ЛОВИ С УМОМ. БЕРЕГИ ПРИРОДУ!</p>
+        <p class="footer-note">Сроки и размеры ориентировочные. Проверяйте актуальные правила перед выездом.</p>
+        <p class="footer-links"><a href="index.html">На главную</a> · <a href="legal.html">Правовая информация</a> · <a href="legal.html#privacy">Политика конфиденциальности</a> · <button type="button" class="footer-link-btn" data-contact-open>Связаться</button></p>
+        <p class="footer-copy">? 2026. ??????? ?????? ??????? ????.</p>
+    </footer>
+    <script src="js/bg.js?v=22"></script>
+    <script src="js/contact.js?v=1"></script>
+</body>
+</html>

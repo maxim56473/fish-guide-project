@@ -1,0 +1,8 @@
+# robots.txt для «РЫБНЫЙ ГИД».
+# После публикации замените example.com на настоящий домен сайта.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://example.com/sitemap.xml
