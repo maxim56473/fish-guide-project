@@ -9,5 +9,6 @@ backups/
 __pycache__/
 *.log
 *.pid
+*.py[cod]
 python/
 cloudflared.exe
