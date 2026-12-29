@@ -1,0 +1,13 @@
+bot_token.txt
+owner-pair-code.txt
+site_url.txt
+support.sqlite3
+logs/
+run/
+incoming/
+backups/
+__pycache__/
+*.log
+*.pid
+python/
+cloudflared.exe
